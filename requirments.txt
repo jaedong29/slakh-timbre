@@ -1,0 +1,9 @@
+torch
+torchaudio
+numpy
+librosa
+matplotlib
+scikit-learn
+soundfile
+pyyaml
+tqdm
